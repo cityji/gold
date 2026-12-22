@@ -24,7 +24,11 @@ for f, magic in expected.items():
         missing.append(f)
         continue
     with f.open('rb') as h:
-        if h.read(len(magic))!=magic:
+        header=h.read(4)
+        # The CDN serves JPEG bytes for some .png paths. Check the actual signature.
+        if magic==b'\x89PNG' and header.startswith(b'\xff\xd8'):
+            magic=b'\xff\xd8'
+        if not header.startswith(magic):
             missing.append(f)
         elif magic==b'\xff\xd8':
             h.seek(-2,2)

@@ -450,7 +450,12 @@ createServer(async (req, res) => {
         return res.end();
       }
       res.writeHead(200, {
-        "Content-Type": types[extname(local)],
+        // A few upstream .png paths return original JPEG bytes.
+        "Content-Type":
+          extname(local) === ".png" &&
+          readFileSync(local).readUInt16BE(0) === 0xffd8
+            ? "image/jpeg"
+            : types[extname(local)],
         "Content-Length": stat.size,
         "Cache-Control": "public, max-age=86400",
       });
