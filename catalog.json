@@ -1,0 +1,2059 @@
+[
+  {
+    "slug": "roman-ring",
+    "name": "Roman Ring",
+    "category": "Rings",
+    "price": 2909,
+    "description": "Small round stones punctuate a polished band engraved with Roman numerals.",
+    "options": [
+      "Size 5",
+      "Size 6",
+      "Size 7",
+      "Size 8",
+      "Size 9",
+      "Size 10"
+    ]
+  },
+  {
+    "slug": "dot-bangle",
+    "name": "Dot Bangle",
+    "category": "Bangles",
+    "price": 3879,
+    "description": "Individually set stones dot the curve of a smooth bangle.",
+    "options": []
+  },
+  {
+    "slug": "love-bangle-bold",
+    "name": "Love Bangle Bold",
+    "category": "Bangles",
+    "price": 3879,
+    "description": "Screw motifs trace a wide, mirror-bright band.",
+    "options": []
+  },
+  {
+    "slug": "love-bangle",
+    "name": "Love Bangle Slim",
+    "category": "Bangles",
+    "price": 3555,
+    "description": "A slim polished bangle with repeating screw details.",
+    "options": []
+  },
+  {
+    "slug": "love-ring",
+    "name": "Love Ring",
+    "category": "Rings",
+    "price": 3879,
+    "description": "A polished ring marked with small screw motifs.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8",
+      "Size 9",
+      "Size 10"
+    ]
+  },
+  {
+    "slug": "glow-clover-necklace",
+    "name": "Glow Clover Necklace",
+    "category": "Necklaces",
+    "price": 4202,
+    "description": "Fine texture defines the four leaves of a clover pendant.",
+    "options": [
+      "Gold",
+      "Black"
+    ]
+  },
+  {
+    "slug": "glow-clover-bracelet-mini",
+    "name": "Glow Clover Bracelet Mini",
+    "category": "Bangles",
+    "price": 4202,
+    "description": "Miniature clovers form a delicate row around the wrist.",
+    "options": [
+      "Gold",
+      "Black",
+      "Green",
+      "Red",
+      "White"
+    ]
+  },
+  {
+    "slug": "glow-clover-bracelet",
+    "name": "Glow Clover Bracelet",
+    "category": "Bracelets",
+    "price": 4525,
+    "description": "Textured clover motifs sit side by side along the bracelet.",
+    "options": [
+      "Black",
+      "Gold",
+      "Green",
+      "Red",
+      "White"
+    ]
+  },
+  {
+    "slug": "pear-drop-huggies",
+    "name": "Pear Drop Huggies",
+    "category": "Earrings",
+    "price": 3232,
+    "description": "Pear-shaped accents hang from close-fitting hoops.",
+    "options": [
+      "Gold",
+      "Silver"
+    ]
+  },
+  {
+    "slug": "wave-ring",
+    "name": "Wave Ring",
+    "category": "Rings",
+    "price": 2909,
+    "description": "A gold-tone wave curls around a line of round stones.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "gem-drops",
+    "name": "Gem Drops",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "Round stones swing beneath smooth gold-tone settings.",
+    "options": []
+  },
+  {
+    "slug": "sparkle-hoops",
+    "name": "Sparkle Hoops",
+    "category": "Earrings",
+    "price": 3232,
+    "description": "Two rows of stones meet polished metal halfway around each hoop.",
+    "options": [
+      "Clear",
+      "Green"
+    ]
+  },
+  {
+    "slug": "orbit-hoops",
+    "name": "Orbit Hoops",
+    "category": "Earrings",
+    "price": 3232,
+    "description": "Rounded gold-tone rings gather along the curve of each hoop.",
+    "options": []
+  },
+  {
+    "slug": "heartline-necklace",
+    "name": "Heartline Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "A fine chain carries a scattering of polished hearts.",
+    "options": []
+  },
+  {
+    "slug": "crossline-earrings",
+    "name": "Crossline Earrings",
+    "category": "Earrings",
+    "price": 3232,
+    "description": "A smooth arc crosses a second curve lined with stones.",
+    "options": []
+  },
+  {
+    "slug": "heartline-bracelet",
+    "name": "Heartline Bracelet",
+    "category": "Bracelets",
+    "price": 2909,
+    "description": "Four plump hearts sit at intervals along a fine chain.",
+    "options": []
+  },
+  {
+    "slug": "crystal-pearl-drops",
+    "name": "Crystal Pearl Drops",
+    "category": "Earrings",
+    "price": 3879,
+    "description": "Large pearls hang beneath bright round stones.",
+    "options": []
+  },
+  {
+    "slug": "hfyv",
+    "name": "Élan Bangle",
+    "category": "Bangles",
+    "price": 2909,
+    "description": "Engraved panels break up the smooth surface of a polished bangle.",
+    "options": []
+  },
+  {
+    "slug": "fusion-bracelet",
+    "name": "Fusion Bracelet",
+    "category": "Bracelets",
+    "price": 3232,
+    "description": "Pearls and stone beads mingle with sculpted gold-tone details.",
+    "options": []
+  },
+  {
+    "slug": "cadence-necklace-copy",
+    "name": "Cadence Necklace",
+    "category": "Necklaces",
+    "price": 3879,
+    "description": "A delicate chain links spaced round stones in individual frames.",
+    "options": [
+      "Clear",
+      "Green"
+    ]
+  },
+  {
+    "slug": "clover-trail-anklet",
+    "name": "Clover Trail Anklet",
+    "category": "Anklets",
+    "price": 3232,
+    "description": "Dark clovers alternate with open clover outlines.",
+    "options": []
+  },
+  {
+    "slug": "stellar-anklet",
+    "name": "Stellar Anklet",
+    "category": "Anklets",
+    "price": 3232,
+    "description": "Tiny stars fall across two tiers of fine chain.",
+    "options": []
+  },
+  {
+    "slug": "pearl-whisper-anklet",
+    "name": "Pearl Whisper Anklet",
+    "category": "Anklets",
+    "price": 3232,
+    "description": "Two fine chains carry pearl accents and a little open charm.",
+    "options": []
+  },
+  {
+    "slug": "lotus-glow-anklet",
+    "name": "Lotus Glow Anklet",
+    "category": "Anklets",
+    "price": 3232,
+    "description": "A pink lotus marks the centre of a double chain.",
+    "options": []
+  },
+  {
+    "slug": "night-sky-anklet",
+    "name": "Night Sky Anklet",
+    "category": "Anklets",
+    "price": 3232,
+    "description": "Crescent motifs hang from two tiers of delicate chain.",
+    "options": []
+  },
+  {
+    "slug": "clover-duo-anklet",
+    "name": "Clover Duo Anklet",
+    "category": "Anklets",
+    "price": 3232,
+    "description": "Contrasting clovers accent two fine strands.",
+    "options": []
+  },
+  {
+    "slug": "sun-disc-anklet",
+    "name": "Sun Disc Anklet",
+    "category": "Anklets",
+    "price": 3232,
+    "description": "Textured discs catch the light along a slim chain.",
+    "options": []
+  },
+  {
+    "slug": "drift-bangle",
+    "name": "Drift Bangle",
+    "category": "Bangles",
+    "price": 2909,
+    "description": "Four open gold-tone arcs sweep across the wrist at different heights.",
+    "options": []
+  },
+  {
+    "slug": "luminary-necklace",
+    "name": "Luminary Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "An elongated setting draws the eye to a pear-cut centre stone.",
+    "options": []
+  },
+  {
+    "slug": "solstice-earrings",
+    "name": "Solstice Earrings",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "Sculpted rays spread out from an open centre.",
+    "options": []
+  },
+  {
+    "slug": "duo-drop-earrings",
+    "name": "Duo Drop Earrings",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "Two teardrop stones sit in smooth polished frames.",
+    "options": []
+  },
+  {
+    "slug": "north-star-bracelet",
+    "name": "North Star Bracelet",
+    "category": "Bracelets",
+    "price": 2909,
+    "description": "A blue stone lights up the centre of a star motif.",
+    "options": []
+  },
+  {
+    "slug": "moonlight-bracelet",
+    "name": "Moonlight Bracelet",
+    "category": "Bracelets",
+    "price": 2909,
+    "description": "Sculpted details alternate with blue stones around the wrist.",
+    "options": []
+  },
+  {
+    "slug": "north-star-necklace",
+    "name": "North Star Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "A star pendant holds a single blue stone at its centre.",
+    "options": []
+  },
+  {
+    "slug": "solaris-earrings",
+    "name": "Solaris Earrings",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "Long gold-tone rays fan around a curved centre.",
+    "options": []
+  },
+  {
+    "slug": "lustre-drop-necklace",
+    "name": "Lustre Drop Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "Three slender drops hang at staggered lengths.",
+    "options": [
+      "Clear",
+      "Pink"
+    ]
+  },
+  {
+    "slug": "harmony-earrings",
+    "name": "Harmony Earrings",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "Heart, round and marquise cuts come together in a cluster.",
+    "options": []
+  },
+  {
+    "slug": "harmony-necklace",
+    "name": "Harmony Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "A mix of heart, round and marquise stones frames the neckline.",
+    "options": []
+  },
+  {
+    "slug": "petalia-necklace",
+    "name": "Petalia Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "Stone petals gather around a pearl accent.",
+    "options": []
+  },
+  {
+    "slug": "regalia-necklace",
+    "name": "Regalia Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "A cascade of pear-cut stones follows the neckline.",
+    "options": []
+  },
+  {
+    "slug": "sculpt-earrings",
+    "name": "Sculpt Earrings",
+    "category": "Earrings",
+    "price": 3555,
+    "description": "An elongated polished form sits beside a stone-set accent.",
+    "options": []
+  },
+  {
+    "slug": "forever-mom-necklace",
+    "name": "Forever Mom Necklace",
+    "category": "Necklaces",
+    "price": 3555,
+    "description": "A polished heart carries a small mom engraving.",
+    "options": []
+  },
+  {
+    "slug": "keepsake-necklace",
+    "name": "Keepsake Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "A pearl-centred eye and pink stone share a charm necklace.",
+    "options": []
+  },
+  {
+    "slug": "flora-heart-necklace",
+    "name": "Flora Heart Necklace",
+    "category": "Necklaces",
+    "price": 3555,
+    "description": "Sculpted details decorate a deep red heart.",
+    "options": []
+  },
+  {
+    "slug": "starfish-bracelet",
+    "name": "Starfish Bracelet",
+    "category": "Bracelets",
+    "price": 3232,
+    "description": "Sculpted starfish dot the bracelet with touches of sparkle.",
+    "options": []
+  },
+  {
+    "slug": "seashell-hoops",
+    "name": "Seashell Hoops",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "Curving ridges give these hoops the shape of a seashell.",
+    "options": []
+  },
+  {
+    "slug": "nazar-hoops",
+    "name": "Nazar Hoops",
+    "category": "Earrings",
+    "price": 3232,
+    "description": "An eye charm with a turquoise-coloured centre hangs from each hoop.",
+    "options": []
+  },
+  {
+    "slug": "verona-bangle",
+    "name": "Verona Bangle",
+    "category": "Bangles",
+    "price": 3232,
+    "description": "Individual stone settings trace the curve of the bangle.",
+    "options": [
+      "White",
+      "Green"
+    ]
+  },
+  {
+    "slug": "lucia-drops",
+    "name": "Lucia Drops",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "An oval of tiny pearls hangs inside a gold-tone frame.",
+    "options": []
+  },
+  {
+    "slug": "marina-earrings",
+    "name": "Marina Earrings",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "Sculpted gold-tone edges frame luminous shell inlays.",
+    "options": []
+  },
+  {
+    "slug": "carnival-necklace",
+    "name": "Carnival Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "Colourful rectangles and round stones scatter across the chain.",
+    "options": []
+  },
+  {
+    "slug": "entwine-ring",
+    "name": "Entwine Ring",
+    "category": "Rings",
+    "price": 3555,
+    "description": "Overlapping bands wrap around a row of bright stones.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "cherie-earrings",
+    "name": "Cherie Earrings",
+    "category": "Earrings",
+    "price": 3555,
+    "description": "A sculpted bow tops a deep red bead.",
+    "options": []
+  },
+  {
+    "slug": "ember-ring",
+    "name": "Ember Ring",
+    "category": "Rings",
+    "price": 2909,
+    "description": "Warm stones line an open gold-tone band.",
+    "options": []
+  },
+  {
+    "slug": "belle-bow-necklace",
+    "name": "Belle Bow Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "A ribbon pendant catches the light along its folds.",
+    "options": []
+  },
+  {
+    "slug": "mosaic-ring",
+    "name": "Mosaic Ring",
+    "category": "Rings",
+    "price": 3232,
+    "description": "Different cuts and colours form a miniature mosaic.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "coil-ear-cuff",
+    "name": "Coil Ear Cuff",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "Polished coils curve around the edge of the ear.",
+    "options": []
+  },
+  {
+    "slug": "maribel-bracelet",
+    "name": "Maribel Bracelet",
+    "category": "Bracelets",
+    "price": 3232,
+    "description": "Pearls alternate with polished gold-tone accents.",
+    "options": []
+  },
+  {
+    "slug": "serpentine-hoops",
+    "name": "Serpentine Hoops",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "A sculpted serpent curls into a hoop.",
+    "options": []
+  },
+  {
+    "slug": "estelle-hoops",
+    "name": "Estelle Hoops",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "A tiny star shares each hoop with a pearl drop.",
+    "options": []
+  },
+  {
+    "slug": "dazzle-necklace",
+    "name": "Dazzle Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "Round stones in fine frames dangle from the chain.",
+    "options": []
+  },
+  {
+    "slug": "spectrum-ring",
+    "name": "Spectrum Ring",
+    "category": "Rings",
+    "price": 3232,
+    "description": "Large round stones run all the way around the band.",
+    "options": [
+      "Clear / Size 6",
+      "Clear / Size 7",
+      "Clear / Size 8",
+      "Clear / Size 9",
+      "Green / Size 6",
+      "Green / Size 7",
+      "Green / Size 8",
+      "Green / Size 9",
+      "Pink Mix / Size 6",
+      "Pink Mix / Size 7",
+      "Pink Mix / Size 8",
+      "Pink Mix / Size 9"
+    ]
+  },
+  {
+    "slug": "groove-hoops",
+    "name": "Groove Hoops",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "Fine ridges wrap around thick rounded hoops.",
+    "options": [
+      "Gold",
+      "Silver"
+    ]
+  },
+  {
+    "slug": "vantage-necklace",
+    "name": "Vantage Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "A structured collar frames an eye or rectangular centrepiece.",
+    "options": [
+      "Eye / Silver",
+      "Eye / Gold",
+      "Rectangle / Gold",
+      "Rectangle / Silver"
+    ]
+  },
+  {
+    "slug": "pave-huggies",
+    "name": "Pavé Huggies",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "A neat line of small stones follows the curve of each huggie.",
+    "options": [
+      "Blue",
+      "Green",
+      "Silver Blue",
+      "White"
+    ]
+  },
+  {
+    "slug": "trio-huggies",
+    "name": "Trio Huggies",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "Three pointed marquise stones sit along each small hoop.",
+    "options": [
+      "Blue",
+      "Pink",
+      "Silver Blue",
+      "White"
+    ]
+  },
+  {
+    "slug": "arrow-heart-bracelet",
+    "name": "Arrow-heart Bracelet",
+    "category": "Bracelets",
+    "price": 3232,
+    "description": "A heart detail joins a chain of chunky gold-tone links.",
+    "options": []
+  },
+  {
+    "slug": "rhythm-bracelet",
+    "name": "Rhythm Bracelet",
+    "category": "Bracelets",
+    "price": 2909,
+    "description": "Polished beads alternate with round stones in individual settings.",
+    "options": []
+  },
+  {
+    "slug": "luxe-tennis-bracelet",
+    "name": "Luxe Tennis Bracelet",
+    "category": "Bracelets",
+    "price": 3555,
+    "description": "Round stones form an unbroken line around the wrist.",
+    "options": [
+      "Clear",
+      "Green"
+    ]
+  },
+  {
+    "slug": "tiara-earrings",
+    "name": "Tiara Earrings",
+    "category": "Earrings",
+    "price": 3232,
+    "description": "A round stone sits above a fan of pointed stones.",
+    "options": []
+  },
+  {
+    "slug": "interlace-ring",
+    "name": "Interlace Ring",
+    "category": "Rings",
+    "price": 2909,
+    "description": "Crossing bands create the look of a woven stack.",
+    "options": [
+      "Dual Tone",
+      "Gold",
+      "Silver"
+    ]
+  },
+  {
+    "slug": "solara-necklace",
+    "name": "Solara Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "Pearl accents accompany a sun charm.",
+    "options": []
+  },
+  {
+    "slug": "beacon-necklace",
+    "name": "Beacon Necklace",
+    "category": "Necklaces",
+    "price": 3555,
+    "description": "A single round stone hangs from a fine necklace.",
+    "options": []
+  },
+  {
+    "slug": "majestic-ring",
+    "name": "Majestic Ring",
+    "category": "Rings",
+    "price": 3555,
+    "description": "A prominent oval stone sits inside a decorative frame.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "cascade-ring",
+    "name": "Cascade Ring",
+    "category": "Rings",
+    "price": 2909,
+    "description": "Pear-shaped stones follow one another around the band.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "paragon-ring",
+    "name": "Paragon Band",
+    "category": "Rings",
+    "price": 3555,
+    "description": "A row of rectangular stones wraps around the finger.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "lustre-earrings",
+    "name": "Lustre Earrings",
+    "category": "Earrings",
+    "price": 3232,
+    "description": "White surfaces meet polished gold-tone edges in smooth or sculpted styles.",
+    "options": [
+      "Sculpted",
+      "Smooth"
+    ]
+  },
+  {
+    "slug": "bezel-band",
+    "name": "Bezel Band",
+    "category": "Rings",
+    "price": 2909,
+    "description": "A fine rim surrounds each round stone in this continuous band.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "pillar-ring",
+    "name": "Pillar Ring",
+    "category": "Rings",
+    "price": 2909,
+    "description": "Two elongated forms flank an oval centre stone.",
+    "options": []
+  },
+  {
+    "slug": "sway-ring",
+    "name": "Sway Ring",
+    "category": "Rings",
+    "price": 2909,
+    "description": "Sweeping curves cradle a pear-cut stone.",
+    "options": []
+  },
+  {
+    "slug": "fond-necklace",
+    "name": "Fond Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "A tiny heart sits at the midpoint of a fine chain.",
+    "options": []
+  },
+  {
+    "slug": "duet-bangle",
+    "name": "Duet Bangle",
+    "category": "Bangles",
+    "price": 3232,
+    "description": "Two lines of round stones curve across the wrist.",
+    "options": []
+  },
+  {
+    "slug": "vertex-bangle",
+    "name": "Vertex Bangle",
+    "category": "Bangles",
+    "price": 2909,
+    "description": "Square frames give round stones a geometric outline.",
+    "options": []
+  },
+  {
+    "slug": "palette-bangle",
+    "name": "Palette Bangle",
+    "category": "Bangles",
+    "price": 3232,
+    "description": "Oval stones sit in individual frames across the bangle.",
+    "options": []
+  },
+  {
+    "slug": "linear-bangle",
+    "name": "Linear Bangle",
+    "category": "Bangles",
+    "price": 2909,
+    "description": "Spaced rectangular stones accent a solid band.",
+    "options": [
+      "Clear",
+      "Green"
+    ]
+  },
+  {
+    "slug": "regent-bracelet",
+    "name": "Regent Bracelet",
+    "category": "Bracelets",
+    "price": 3232,
+    "description": "Textured borders run beside a row of round stones.",
+    "options": []
+  },
+  {
+    "slug": "halo-link-bracelet",
+    "name": "Halo Link Bracelet",
+    "category": "Bracelets",
+    "price": 3555,
+    "description": "Linked circular frames hold individual round stones.",
+    "options": [
+      "Clear",
+      "Green"
+    ]
+  },
+  {
+    "slug": "avenue-bracelet",
+    "name": "Avenue Bracelet",
+    "category": "Bracelets",
+    "price": 3555,
+    "description": "Baguette cuts alternate with round stones.",
+    "options": [
+      "Clear",
+      "Green"
+    ]
+  },
+  {
+    "slug": "lovelle-bracelet",
+    "name": "Lovelle Bracelet",
+    "category": "Bracelets",
+    "price": 3555,
+    "description": "A sequence of heart-shaped stones circles the wrist.",
+    "options": [
+      "Clear",
+      "Green"
+    ]
+  },
+  {
+    "slug": "riviera-bracelet",
+    "name": "Riviera Bracelet",
+    "category": "Bracelets",
+    "price": 3555,
+    "description": "An uninterrupted line of stones runs from end to end.",
+    "options": []
+  },
+  {
+    "slug": "tempo-bracelet",
+    "name": "Tempo Bracelet",
+    "category": "Bracelets",
+    "price": 2909,
+    "description": "Long open links alternate with round accents.",
+    "options": []
+  },
+  {
+    "slug": "magnolia-earrings",
+    "name": "Magnolia Earrings",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "Petal inlays form a luminous flower.",
+    "options": []
+  },
+  {
+    "slug": "bow-heart-earrings",
+    "name": "Bow & Heart Earrings",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "A ribbon bow pairs with a heart motif.",
+    "options": []
+  },
+  {
+    "slug": "tide-bracelet",
+    "name": "Tide Bracelet",
+    "category": "Bracelets",
+    "price": 2909,
+    "description": "Oval beads sit between flowing gold-tone accents.",
+    "options": []
+  },
+  {
+    "slug": "pearl-bloom-hoops",
+    "name": "Pearl Bloom Hoops",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "Clusters of small pearls wrap around each hoop.",
+    "options": []
+  },
+  {
+    "slug": "heart-ring",
+    "name": "Heart Ring",
+    "category": "Rings",
+    "price": 2909,
+    "description": "Open hearts repeat around the finger.",
+    "options": []
+  },
+  {
+    "slug": "twine-bracelet",
+    "name": "Twine Bracelet",
+    "category": "Bracelets",
+    "price": 2586,
+    "description": "Fine twisting turns the chain into a slender rope.",
+    "options": []
+  },
+  {
+    "slug": "harlow-bracelet",
+    "name": "Harlow Anklet",
+    "category": "Anklets",
+    "price": 3232,
+    "description": "Figaro links alternate short and long shapes around the ankle.",
+    "options": []
+  },
+  {
+    "slug": "titan-bracelet",
+    "name": "Titan Bracelet",
+    "category": "Bracelets",
+    "price": 2909,
+    "description": "Broad curb links interlock in a substantial chain.",
+    "options": []
+  },
+  {
+    "slug": "cowrie-bracelet",
+    "name": "Cowrie Bracelet",
+    "category": "Bracelets",
+    "price": 3555,
+    "description": "Detailed cowrie shells link together around the wrist.",
+    "options": []
+  },
+  {
+    "slug": "axis-bracelet",
+    "name": "Axis Bracelet",
+    "category": "Bracelets",
+    "price": 2909,
+    "description": "Open rectangles join to form a geometric chain.",
+    "options": []
+  },
+  {
+    "slug": "bamboo-bracelet",
+    "name": "Bamboo Bangle",
+    "category": "Bangles",
+    "price": 2909,
+    "description": "Bamboo-like segments shape the curve of this bangle.",
+    "options": []
+  },
+  {
+    "slug": "sphere-bracelet",
+    "name": "Sphere Bracelet",
+    "category": "Bracelets",
+    "price": 2909,
+    "description": "Rounded beads form a continuous strand.",
+    "options": []
+  },
+  {
+    "slug": "amora-necklace",
+    "name": "Amora Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "A heart pendant catches the light across its surface.",
+    "options": []
+  },
+  {
+    "slug": "cherish-ring",
+    "name": "Cherish Ring",
+    "category": "Rings",
+    "price": 2586,
+    "description": "Heart-shaped links interlock to form a band.",
+    "options": []
+  },
+  {
+    "slug": "dew-bracelet",
+    "name": "Dew Bracelet",
+    "category": "Bracelets",
+    "price": 2586,
+    "description": "Tiny beads give a fine chain a dotted texture.",
+    "options": []
+  },
+  {
+    "slug": "herringbone-bracelet",
+    "name": "Snake Bracelet",
+    "category": "Bracelets",
+    "price": 2909,
+    "description": "A flat herringbone chain lies smooth against the wrist.",
+    "options": []
+  },
+  {
+    "slug": "helix-bracelet",
+    "name": "Helix Bracelet",
+    "category": "Bracelets",
+    "price": 2909,
+    "description": "Spiralling links create a rope texture.",
+    "options": []
+  },
+  {
+    "slug": "illuminate-bracelet",
+    "name": "Illuminate Bracelet",
+    "category": "Bracelets",
+    "price": 3555,
+    "description": "Baguette-cut zircon stones create a line of narrow facets.",
+    "options": []
+  },
+  {
+    "slug": "valentina-ring",
+    "name": "Valentina Ring",
+    "category": "Rings",
+    "price": 3232,
+    "description": "Heart-cut zircons sit together across the band.",
+    "options": [
+      "Size 7"
+    ]
+  },
+  {
+    "slug": "the-essential-stack",
+    "name": "The Essential Stack",
+    "category": "Bangles",
+    "price": 2909,
+    "description": "Choose an individual bangle to wear alone or build into a stack.",
+    "options": [
+      "Amora Bangle",
+      "Linea Bangle",
+      "Lucent Bangle"
+    ]
+  },
+  {
+    "slug": "rosina-necklace",
+    "name": "Rosina Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "A raised rose sits inside a decorative frame.",
+    "options": []
+  },
+  {
+    "slug": "flow-ring",
+    "name": "Flow Ring",
+    "category": "Rings",
+    "price": 2263,
+    "description": "A gentle wave runs all the way around the band.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "eternity-band",
+    "name": "Eternity Band",
+    "category": "Rings",
+    "price": 2586,
+    "description": "A circle of polished beads gives this band a scalloped edge.",
+    "options": [
+      "Size 9",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "solitaire-ring",
+    "name": "Solitaire Ring",
+    "category": "Rings",
+    "price": 3555,
+    "description": "An emerald-cut zircon takes centre stage in a single-stone setting.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "rosalie-necklace",
+    "name": "Rosalie Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "A sculpted rose opens into layers of petals.",
+    "options": [
+      "Gold",
+      "Silver"
+    ]
+  },
+  {
+    "slug": "elara-ring",
+    "name": "Elara Ring",
+    "category": "Rings",
+    "price": 3879,
+    "description": "Two zircon stones share the centre of the band.",
+    "options": [
+      "Size 6",
+      "Size 8",
+      "Size 7"
+    ]
+  },
+  {
+    "slug": "iris-ring",
+    "name": "Iris Ring",
+    "category": "Rings",
+    "price": 2586,
+    "description": "An eye-shaped setting surrounds a marquise stone.",
+    "options": [
+      "Champagne / Size 6",
+      "Champagne / Size 7",
+      "Champagne / Size 8",
+      "Clear / Size 6",
+      "Clear / Size 7",
+      "Clear / Size 8",
+      "Green / Size 6",
+      "Green / Size 7",
+      "Green / Size 8",
+      "Purple / Size 6",
+      "Purple / Size 7",
+      "Purple / Size 8"
+    ]
+  },
+  {
+    "slug": "nest-ring",
+    "name": "Nest Ring",
+    "category": "Rings",
+    "price": 2586,
+    "description": "A sculpted band holds an oval stone that appears to float.",
+    "options": [
+      "Size 7",
+      "Size 8",
+      "Size 9"
+    ]
+  },
+  {
+    "slug": "oasis-necklace",
+    "name": "Oasis Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "A detailed palm tree hangs from the chain.",
+    "options": []
+  },
+  {
+    "slug": "prism-hoops",
+    "name": "Prism Hoops",
+    "category": "Earrings",
+    "price": 3555,
+    "description": "A row of baguette stones traces each hoop.",
+    "options": [
+      "Clear",
+      "Cyan",
+      "Hot Pink",
+      "Purple",
+      "Pink"
+    ]
+  },
+  {
+    "slug": "aveline-necklace",
+    "name": "Aveline Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "A softly rounded rectangular frame holds a bright centre stone.",
+    "options": [
+      "Blue",
+      "Champagne",
+      "Clear",
+      "Green"
+    ]
+  },
+  {
+    "slug": "aurelia-ring",
+    "name": "Aurelia Ring",
+    "category": "Rings",
+    "price": 3555,
+    "description": "Sculpted edges surround a bold oval centre.",
+    "options": [
+      "Black / Size 6",
+      "Black / Size 7",
+      "Black / Size 8",
+      "Green / Size 6",
+      "Green / Size 7",
+      "Green / Size 8",
+      "Red / Size 6",
+      "Red / Size 7",
+      "Red / Size 8",
+      "White / Size 6",
+      "White / Size 7",
+      "White / Size 8"
+    ]
+  },
+  {
+    "slug": "dune-ring",
+    "name": "Dune Ring",
+    "category": "Rings",
+    "price": 2586,
+    "description": "A smooth sculpted band reflects light across its curves.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "coast-ring",
+    "name": "Coast Ring",
+    "category": "Rings",
+    "price": 2909,
+    "description": "A flowing border encloses a shell inlay.",
+    "options": [
+      "Black / Size 6",
+      "Black / Size 7",
+      "Black / Size 8",
+      "White / Size 6",
+      "White / Size 7",
+      "White / Size 8"
+    ]
+  },
+  {
+    "slug": "elise-necklace",
+    "name": "Elise Pendent",
+    "category": "Pendants",
+    "price": 1616,
+    "description": "An oval pendant with a smooth rim and luminous centre.",
+    "options": [
+      "Gold",
+      "Silver"
+    ]
+  },
+  {
+    "slug": "alina-necklace",
+    "name": "Alina Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "Pointed marquise stones form a delicate arrangement.",
+    "options": [
+      "Gold",
+      "Silver"
+    ]
+  },
+  {
+    "slug": "mira-drop-earrings",
+    "name": "Mira Drop Earrings",
+    "category": "Earrings",
+    "price": 2909,
+    "description": "Marquise and pear cuts combine in a hanging design.",
+    "options": []
+  },
+  {
+    "slug": "lumi-bangle",
+    "name": "Lumi Bangle",
+    "category": "Bangles",
+    "price": 3232,
+    "description": "A sculpted stone-set bangle in bamboo, rectangular or round styles.",
+    "options": [
+      "Bamboo",
+      "Round",
+      "Rectangle"
+    ]
+  },
+  {
+    "slug": "liora-necklace",
+    "name": "Liora Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "Soft contours wrap around an oval centre stone.",
+    "options": [
+      "Gold",
+      "Silver"
+    ]
+  },
+  {
+    "slug": "rosette-necklace",
+    "name": "Rosette Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "Four stone-set petals form a small rosette.",
+    "options": [
+      "Gold",
+      "Silver"
+    ]
+  },
+  {
+    "slug": "blush-ring",
+    "name": "Blush Ring",
+    "category": "Rings",
+    "price": 3555,
+    "description": "Gold-tone curves hold two stones side by side.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "flora-drop-necklace",
+    "name": "Flora Drop Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "A floral motif accents the drop of a Y-shaped necklace.",
+    "options": []
+  },
+  {
+    "slug": "halo-band",
+    "name": "Halo Band",
+    "category": "Rings",
+    "price": 3232,
+    "description": "Geometric openings alternate with bright stone details.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "orbit-ring",
+    "name": "Orbit Ring",
+    "category": "Rings",
+    "price": 2909,
+    "description": "A sweeping curve wraps around a single stone.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "celeste-necklace",
+    "name": "Celeste Necklace",
+    "category": "Necklaces",
+    "price": 3232,
+    "description": "Small crystals sit at intervals along the chain.",
+    "options": []
+  },
+  {
+    "slug": "contour-bangle",
+    "name": "Contour Bangle",
+    "category": "Bangles",
+    "price": 3232,
+    "description": "Angular edges frame a precise arrangement of stones.",
+    "options": []
+  },
+  {
+    "slug": "twin-band-ring",
+    "name": "Twin Band Ring",
+    "category": "Rings",
+    "price": 2909,
+    "description": "Two polished bands join in a single sculpted shape.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "dainty-bow-bracelet",
+    "name": "Dainty Bow Bracelet",
+    "category": "Bracelets",
+    "price": 2586,
+    "description": "A small ribbon bow rests against the wrist.",
+    "options": []
+  },
+  {
+    "slug": "credle-ring",
+    "name": "Credle Ring",
+    "category": "Rings",
+    "price": 3555,
+    "description": "A curved band wraps around an oval stone.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "unity-ring",
+    "name": "Unity Ring",
+    "category": "Rings",
+    "price": 2909,
+    "description": "Two contrasting pear-shaped stones meet at the centre.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "blossom-ring",
+    "name": "Blossom Ring",
+    "category": "Rings",
+    "price": 3232,
+    "description": "Small flowers share the band with sparkling accents.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "nova-drop-hoops",
+    "name": "Nova Drop Hoops",
+    "category": "Earrings",
+    "price": 3555,
+    "description": "Polished curves taper into a flowing drop.",
+    "options": [
+      "13Mm",
+      "15Mm",
+      "17Mm"
+    ]
+  },
+  {
+    "slug": "willow-ring",
+    "name": "Willow Ring",
+    "category": "Rings",
+    "price": 3232,
+    "description": "Slender curves echo the sweep of willow branches.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "ever-v-ring",
+    "name": "Ever V Ring",
+    "category": "Rings",
+    "price": 2586,
+    "description": "A pointed V gives this band its angular profile.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "leaf-weave-bangle",
+    "name": "Leaf Weave Bangle",
+    "category": "Bangles",
+    "price": 3555,
+    "description": "Interwoven leaves trace a botanical pattern.",
+    "options": []
+  },
+  {
+    "slug": "vintage-bloom-bangle",
+    "name": "Vintage Bloom Bangle",
+    "category": "Bangles",
+    "price": 3232,
+    "description": "A floral motif gives this bangle a vintage finish.",
+    "options": []
+  },
+  {
+    "slug": "icon-bangle",
+    "name": "Icon Bangle",
+    "category": "Bangles",
+    "price": 3555,
+    "description": "A simple polished profile for stacking with textured bangles.",
+    "options": [
+      "Gold",
+      "Silver"
+    ]
+  },
+  {
+    "slug": "emerald-aura-ring",
+    "name": "Emerald Aura Ring",
+    "category": "Rings",
+    "price": 3232,
+    "description": "An eternity setting carries stones all around the finger.",
+    "options": [
+      "Size 6 / Clear",
+      "Size 6 / Green",
+      "Size 7 / Clear",
+      "Size 7 / Green",
+      "Size 8 / Clear",
+      "Size 8 / Green"
+    ]
+  },
+  {
+    "slug": "hug-ring",
+    "name": "Hug Ring",
+    "category": "Rings",
+    "price": 2586,
+    "description": "A wraparound band curves in like an embrace.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "ripple-cuff-bracelet",
+    "name": "Ripple Cuff Bracelet",
+    "category": "Bracelets",
+    "price": 2909,
+    "description": "Soft undulations shape the edge of an open cuff.",
+    "options": []
+  },
+  {
+    "slug": "nova-bangle",
+    "name": "Nova Bangle",
+    "category": "Bangles",
+    "price": 2909,
+    "description": "Gear-inspired details give the bangle a mechanical rhythm.",
+    "options": [
+      "Gold",
+      "Silver"
+    ]
+  },
+  {
+    "slug": "rayna-ring",
+    "name": "Rayna Ring",
+    "category": "Rings",
+    "price": 2909,
+    "description": "Engraving spreads across the face of this statement ring.",
+    "options": [
+      "Size 6",
+      "Size 7",
+      "Size 8"
+    ]
+  },
+  {
+    "slug": "paper-clip-bracelet",
+    "name": "Paper Clip Bracelet",
+    "category": "Bracelets",
+    "price": 3232,
+    "description": "Elongated paperclip links carry a small sparkling accent.",
+    "options": []
+  },
+  {
+    "slug": "spiral-earrings",
+    "name": "Spiral Earrings",
+    "category": "Earrings",
+    "price": 3555,
+    "description": "Three curved bands give these hoops a layered profile.",
+    "options": [
+      "Gold",
+      "Silver"
+    ]
+  },
+  {
+    "slug": "classic-bangles",
+    "name": "Classic Bangles",
+    "category": "Bangles",
+    "price": 2909,
+    "description": "A plain polished bangle with a smooth reflective surface.",
+    "options": [
+      "Gold",
+      "Silver"
+    ]
+  },
+  {
+    "slug": "sunburst-flower-bangle",
+    "name": "Sunburst Flower Bangle",
+    "category": "Bangles",
+    "price": 3555,
+    "description": "Small zircon accents highlight a sunburst flower motif.",
+    "options": []
+  },
+  {
+    "slug": "evil-eye-bracelet",
+    "name": "Evil Eye Bracelet",
+    "category": "Bracelets",
+    "price": 3232,
+    "description": "An eye motif anchors this gold-tone bracelet.",
+    "options": []
+  },
+  {
+    "slug": "gs-midnight-bloom-german-silver-earrings",
+    "name": "Midnight Bloom German Silver Earrings",
+    "category": "German Silver",
+    "price": 290,
+    "description": "A dark floral motif stands out against a silver-tone setting.",
+    "options": []
+  },
+  {
+    "slug": "gs-german-earrings",
+    "name": "German Earrings",
+    "category": "German Silver",
+    "price": 230,
+    "description": "Coloured stones give this pair a bright focal point.",
+    "options": [
+      "Olive green",
+      "Pink"
+    ]
+  },
+  {
+    "slug": "gs-antique-gold-stone-stud-earrings",
+    "name": "Antique Gold Stone Stud Earrings",
+    "category": "German Silver",
+    "price": 230,
+    "description": "A warm antique finish frames each coloured stud.",
+    "options": [
+      "Olive green",
+      "GREEN 2",
+      "Red",
+      "Pink"
+    ]
+  },
+  {
+    "slug": "gs-elephant-motif-pearl-stud-earrings-german-silver-antique-finish",
+    "name": "Elephant Motif Pearl Stud Earrings – German Silver (Antique Finish)",
+    "category": "German Silver",
+    "price": 200,
+    "description": "Pearl accents sit beneath a pair of miniature elephants.",
+    "options": []
+  },
+  {
+    "slug": "gs-royal-kundan-pearl-drop-earrings-german-silver-finish",
+    "name": "Royal Kundan Pearl Drop Earrings – German Silver Finish",
+    "category": "German Silver",
+    "price": 150,
+    "description": "Kundan settings meet suspended pearl drops.",
+    "options": []
+  },
+  {
+    "slug": "gs-turquoise-bloom-vintage-earrings",
+    "name": "Turquoise Bloom Vintage Earrings",
+    "category": "German Silver",
+    "price": 230,
+    "description": "A vintage floral design with a bright stone centre.",
+    "options": [
+      "Olive green",
+      "Navy",
+      "Sandal",
+      "Pink"
+    ]
+  },
+  {
+    "slug": "gs-black-onyx-pearl-drop-stud-earrings-german-silver-antique-finish",
+    "name": "Black Onyx Pearl Drop Stud Earrings – German Silver (Antique Finish)",
+    "category": "German Silver",
+    "price": 180,
+    "description": "Black onyx contrasts with pale pearl drops.",
+    "options": []
+  },
+  {
+    "slug": "gs-classic-pearl-drop-stud-earrings-german-silver-antique-finish",
+    "name": "Classic Pearl Drop Stud Earrings – German Silver (Antique Finish)",
+    "category": "German Silver",
+    "price": 200,
+    "description": "Pearl drops soften the antique finish of these studs.",
+    "options": []
+  },
+  {
+    "slug": "gs-elegant-kundan-pearl-drop-earrings-premium-german-silver",
+    "name": "Elegant Kundan Pearl Drop Earrings – Premium German Silver",
+    "category": "German Silver",
+    "price": 150,
+    "description": "Pearl drops swing below the Kundan settings.",
+    "options": [
+      "Model 1",
+      "Model 2"
+    ],
+    "optionPrices": {
+      "Model 1": 150,
+      "Model 2": 240
+    }
+  },
+  {
+    "slug": "gs-turquoise-leaf-charm-earrings",
+    "name": "Turquoise Leaf Charm Earrings",
+    "category": "German Silver",
+    "price": 230,
+    "description": "Leaf-shaped charms hang from coloured accents.",
+    "options": [
+      "Green",
+      "Navy",
+      "Purple",
+      "Sandal"
+    ]
+  },
+  {
+    "slug": "gs-tone-glossy-stone-stud-earrings",
+    "name": "Tone Glossy Stone Stud Earrings",
+    "category": "German Silver",
+    "price": 230,
+    "description": "Glossy round stones sit in compact stud settings.",
+    "options": [
+      "GREEN",
+      "ORANGE",
+      "PINK",
+      "BLUE",
+      "PEACH"
+    ]
+  },
+  {
+    "slug": "gs-black-stone-pearl-drop-stud-earrings-german-silver-antique-finish",
+    "name": "Black Stone Pearl Drop Stud Earrings – German Silver (Antique Finish)",
+    "category": "German Silver",
+    "price": 150,
+    "description": "Dark stones anchor a pair of pearl drops.",
+    "options": []
+  },
+  {
+    "slug": "gs-classic-pearl-drop-stud-earrings-german-silver-antique-finish-1",
+    "name": "Classic Pearl Drop Stud Earrings – German Silver (Antique Finish)",
+    "category": "German Silver",
+    "price": 150,
+    "description": "Antique silver tones frame a pair of delicate pearl drops.",
+    "options": []
+  },
+  {
+    "slug": "gs-black-floral-pearl-drop-stud-earrings",
+    "name": "Black Floral Pearl Drop Stud Earrings",
+    "category": "German Silver",
+    "price": 250,
+    "description": "Black floral studs end in pale pearl accents.",
+    "options": []
+  },
+  {
+    "slug": "gs-stone-with-lotus-pearl-earrings",
+    "name": "Stone With Lotus Pearl Earrings",
+    "category": "German Silver",
+    "price": 230,
+    "description": "Lotus details sit between a coloured stone and pearl accents.",
+    "options": [
+      "Yellow"
+    ]
+  },
+  {
+    "slug": "gs-german-silver-stone-earrings",
+    "name": "German Silver Stone Earrings",
+    "category": "German Silver",
+    "price": 230,
+    "description": "Floral outlines meet teardrop-shaped stones.",
+    "options": [
+      "Sandal",
+      "Pink"
+    ]
+  },
+  {
+    "slug": "gs-german-silver-teardrop-stone-earrings",
+    "name": "German Silver Teardrop Stone Earrings",
+    "category": "German Silver",
+    "price": 230,
+    "description": "A teardrop stone sits within a silver-tone border.",
+    "options": [
+      "Olive green",
+      "Sandal",
+      "SKY BLUE"
+    ]
+  },
+  {
+    "slug": "gs-black-stone-german-silver-stud-earrings",
+    "name": "Black Stone German Silver Stud Earrings",
+    "category": "German Silver",
+    "price": 230,
+    "description": "Black stones contrast with silver-tone stud settings.",
+    "options": []
+  },
+  {
+    "slug": "gs-stone-dangler-silver-earrings",
+    "name": "Stone Dangler Silver Earrings",
+    "category": "German Silver",
+    "price": 230,
+    "description": "A detailed silver-tone frame surrounds each dangling stone.",
+    "options": [
+      "PURPLE",
+      "SKY BLUE",
+      "GREEN",
+      "YELLOW",
+      "PINK",
+      "NAVY BLUE"
+    ]
+  },
+  {
+    "slug": "gs-beaded-pearl-dangler-earrings",
+    "name": "Beaded Pearl Dangler Earrings",
+    "category": "German Silver",
+    "price": 230,
+    "description": "Coloured beads and pearl accents move together.",
+    "options": [
+      "BLUE",
+      "PINK",
+      "DARK GREEN",
+      "BLACK"
+    ]
+  },
+  {
+    "slug": "gs-oxidised-pink-floral-jhumka-earrings",
+    "name": "Oxidised Pink Floral Earrings",
+    "category": "German Silver",
+    "price": 240,
+    "description": "Pink petals stand out against an oxidised finish.",
+    "options": []
+  },
+  {
+    "slug": "gs-boho-blossom-dangle-earrings",
+    "name": "Boho Blossom Dangle Earrings",
+    "category": "German Silver",
+    "price": 230,
+    "description": "Flower motifs swing from a pair of dangling earrings.",
+    "options": []
+  },
+  {
+    "slug": "ic-green-stone-pendant-invisible-chain",
+    "name": "Traditional Invisible Chain Necklace",
+    "category": "Invisible Chain",
+    "price": 990,
+    "description": "A fine transparent strand draws attention to a traditional pendant.",
+    "options": [
+      "pink"
+    ]
+  },
+  {
+    "slug": "ic-flower-drop-invisible-chain",
+    "name": "Flower Drop Invisible Chain",
+    "category": "Invisible Chain",
+    "price": 950,
+    "description": "A small flower appears to float at the neckline.",
+    "options": [
+      "Red",
+      "Nevy Blue",
+      "skyblue",
+      "Pink"
+    ]
+  },
+  {
+    "slug": "ic-traditional-lakshmi-pendant-invisible-chain",
+    "name": "Traditional Lakshmi Pendant Invisible Chain",
+    "category": "Invisible Chain",
+    "price": 1000,
+    "description": "A Lakshmi pendant with ruby-coloured accents hangs on a transparent strand.",
+    "options": []
+  },
+  {
+    "slug": "ic-drop-with-pearl-invisible-chain",
+    "name": "Royal Ruby Pearl Invisible Chain",
+    "category": "Invisible Chain",
+    "price": 880,
+    "description": "Pearl accents soften the deep colour of the pendant.",
+    "options": [
+      "Red",
+      "Pink"
+    ]
+  },
+  {
+    "slug": "ic-invisible-chain-necklace-with-ruby-pendant-pearls-1",
+    "name": "Invisible Chain Necklace with Ruby Pendant & Pearls",
+    "category": "Invisible Chain",
+    "price": 1050,
+    "description": "A ring of pearls surrounds a ruby-toned centre.",
+    "options": []
+  },
+  {
+    "slug": "ic-pink-stone-pearl-pendant-invisible-chain",
+    "name": "Pearl Pendant Invisible Chain",
+    "category": "Invisible Chain",
+    "price": 800,
+    "description": "A pearl pendant appears to rest directly against the skin.",
+    "options": [
+      "Pink"
+    ]
+  },
+  {
+    "slug": "ic-lakshmi-divine-charm-invisible-necklace",
+    "name": "Lakshmi Divine Charm Invisible Necklace",
+    "category": "Invisible Chain",
+    "price": 1000,
+    "description": "A Lakshmi charm hangs from a nearly invisible strand.",
+    "options": []
+  },
+  {
+    "slug": "ic-peacock-invisible-chain",
+    "name": "Peacock Invisible Chain",
+    "category": "Invisible Chain",
+    "price": 1250,
+    "description": "A peacock pendant sits at the centre of a transparent necklace.",
+    "options": []
+  },
+  {
+    "slug": "ic-invisible-chain-necklace-with-purple-stone-pearls",
+    "name": "Invisible Chain Necklace with Purple Stone & Pearls",
+    "category": "Invisible Chain",
+    "price": 1000,
+    "description": "Small pearls frame an oval purple pendant.",
+    "options": []
+  },
+  {
+    "slug": "ic-invisible-chain-necklace-with-pink-stone-pearls",
+    "name": "Invisible Chain Necklace with Pink Stone & Pearls",
+    "category": "Invisible Chain",
+    "price": 1050,
+    "description": "A pink teardrop sits among pearl accents.",
+    "options": []
+  },
+  {
+    "slug": "ic-premium-multi-charm-stone-invisible-chain",
+    "name": "Premium Multi-Charm Stone Invisible Chain",
+    "category": "Invisible Chain",
+    "price": 750,
+    "description": "Several small stone charms share a fine transparent strand.",
+    "options": [
+      "White"
+    ]
+  },
+  {
+    "slug": "ic-traditional-lakshmi-pink-stone-pearl-pendant-necklace",
+    "name": "Traditional Lakshmi Pink Stone Pearl Pendant Necklace",
+    "category": "Invisible Chain",
+    "price": 750,
+    "description": "Pink stones and pearls frame a Lakshmi motif.",
+    "options": []
+  },
+  {
+    "slug": "ic-premium-pink-stone-pearl-pendant-necklace",
+    "name": "Traditional Peacock Design Invisible Chain Necklace",
+    "category": "Invisible Chain",
+    "price": 900,
+    "description": "A traditional peacock motif hangs from a barely visible chain.",
+    "options": [
+      "Red",
+      "Pink"
+    ]
+  },
+  {
+    "slug": "ic-royal-temple-glow-invisible-necklace",
+    "name": "Royal Temple Glow Invisible Necklace",
+    "category": "Invisible Chain",
+    "price": 1000,
+    "description": "A temple-inspired centrepiece rests on a transparent strand.",
+    "options": []
+  },
+  {
+    "slug": "ic-lakshmi-royal-emerald-invisible-necklace",
+    "name": "Lakshmi Royal Emerald Invisible Necklace",
+    "category": "Invisible Chain",
+    "price": 1000,
+    "description": "Emerald tones accent a sculpted Lakshmi pendant.",
+    "options": []
+  },
+  {
+    "slug": "ic-royal-peacock-shine-invisible-necklace",
+    "name": "Royal Peacock Shine Invisible Necklace",
+    "category": "Invisible Chain",
+    "price": 1250,
+    "description": "A peacock design catches the light at the neckline.",
+    "options": []
+  },
+  {
+    "slug": "ic-classic-crystal-invisible-necklace",
+    "name": "Classic Crystal Invisible Necklace",
+    "category": "Invisible Chain",
+    "price": 950,
+    "description": "A crystal pendant takes centre stage on a clear strand.",
+    "options": []
+  },
+  {
+    "slug": "ic-crystal-bloom-pink-invisible-necklace",
+    "name": "Crystal Bloom Pink Invisible Necklace",
+    "category": "Invisible Chain",
+    "price": 950,
+    "description": "Pink crystal accents form a small blossom.",
+    "options": []
+  },
+  {
+    "slug": "ic-royal-pink-stone-invisible-chain-1",
+    "name": "Elegant Pink Pendant Invisible Chain Necklace",
+    "category": "Invisible Chain",
+    "price": 950,
+    "description": "A pink pendant sits at the centre of a barely visible chain.",
+    "options": []
+  },
+  {
+    "slug": "ic-royal-green-crystal-invisible-chain-necklace",
+    "name": "Royal Green Crystal Invisible Chain Necklace",
+    "category": "Invisible Chain",
+    "price": 950,
+    "description": "A rich green crystal appears to float at the neckline.",
+    "options": []
+  },
+  {
+    "slug": "ic-royal-hexagon-pink-stone-invisible-chain",
+    "name": "Luxury Pink Pendant Invisible Chain Necklace",
+    "category": "Invisible Chain",
+    "price": 950,
+    "description": "A six-sided pink pendant gives this necklace a geometric profile.",
+    "options": []
+  },
+  {
+    "slug": "ic-royal-pink-stone-invisible-chain",
+    "name": "Royal Pink Stone Invisible Chain",
+    "category": "Invisible Chain",
+    "price": 950,
+    "description": "Pink crystal brings colour to a fine transparent necklace.",
+    "options": []
+  },
+  {
+    "slug": "ic-temple-lakshmi-invisible-chain-necklace-multi-color-stones",
+    "name": "Temple Lakshmi Invisible Chain Necklace - Multi-Color Stones",
+    "category": "Invisible Chain",
+    "price": 1000,
+    "description": "Multicoloured stones accent a traditional Lakshmi pendant.",
+    "options": []
+  },
+  {
+    "slug": "ic-antique-gold-pendant-necklace-with-pink-stone-pearl-drops",
+    "name": "Antique Gold Pendant Necklace with Pink Stone & Pearl Drops",
+    "category": "Invisible Chain",
+    "price": 1000,
+    "description": "Pearl drops hang below a pink stone in an antique gold-tone frame.",
+    "options": []
+  },
+  {
+    "slug": "ic-invisible-chain-necklace-with-ruby-stone-pearl-drops",
+    "name": "Invisible Chain Necklace with Ruby Stone & Pearl Drops",
+    "category": "Invisible Chain",
+    "price": 1050,
+    "description": "A ruby-toned stone sits above a row of pearl drops.",
+    "options": []
+  },
+  {
+    "slug": "ic-invisible-chain-temple-necklace-with-pearls-maroon-beads",
+    "name": "Invisible Chain Temple Necklace with Pearls & Maroon Beads",
+    "category": "Invisible Chain",
+    "price": 950,
+    "description": "Maroon beads and pearls accent a temple-style pendant.",
+    "options": [
+      "Red",
+      "Brown",
+      "Pink"
+    ]
+  },
+  {
+    "slug": "ic-invisible-chain-temple-necklace-with-green-beads-pearls",
+    "name": "Invisible Chain Temple Necklace with Green Beads & Pearls",
+    "category": "Invisible Chain",
+    "price": 950,
+    "description": "Green beads and pearls frame the central temple motif.",
+    "options": []
+  },
+  {
+    "slug": "ic-drop-invisible-chain",
+    "name": "Drop Invisible Chain",
+    "category": "Invisible Chain",
+    "price": 800,
+    "description": "A teardrop pendant hangs from a transparent necklace.",
+    "options": [
+      "GREEN 2",
+      "Red"
+    ]
+  },
+  {
+    "slug": "pc-traditional-peacock-design-antique-jhumka",
+    "name": "Traditional Peacock Design Antique Jhumka",
+    "category": "Peacock Collection",
+    "price": 990,
+    "description": "An antique finish highlights the peacock detail above each bell.",
+    "options": []
+  },
+  {
+    "slug": "pc-peacock-stud-earrings-with-silver-beads",
+    "name": "Peacock Stud Earrings with Silver Beads",
+    "category": "Peacock Collection",
+    "price": 180,
+    "description": "Silver-tone beads trim a pair of peacock studs.",
+    "options": [
+      "BLACK"
+    ]
+  },
+  {
+    "slug": "pc-german-silver-peacock-eye-dangler-jhumkas",
+    "name": "Peacock Eye Dangler Jhumkas",
+    "category": "Peacock Collection",
+    "price": 260,
+    "description": "A peacock-eye motif tops each dangling bell.",
+    "options": []
+  },
+  {
+    "slug": "pc-peacock-eye-stone-oxidized-silver-jhumka-earrings",
+    "name": "Peacock Eye Stone Oxidized Silver Jhumka Earrings",
+    "category": "Peacock Collection",
+    "price": 400,
+    "description": "Stone details highlight the peacock motif against oxidised metal.",
+    "options": []
+  }
+]

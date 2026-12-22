@@ -1,0 +1,101 @@
+.oa-account {
+  width: min(88%, 680px);
+  margin: clamp(42px, 7vw, 95px) auto 96px;
+  text-align: center;
+  font:
+    16px/1.55 Jost,
+    sans-serif;
+  color: #161616;
+  overflow-wrap: anywhere;
+}
+.oa-account h1,
+.oa-account h2 {
+  font:
+    500 clamp(38px, 4vw, 54px)/1.1 "Cormorant Garamond",
+    Georgia,
+    serif;
+  margin: 0 0 15px;
+}
+.oa-account h2 {
+  font-size: 32px;
+  margin-top: 44px;
+}
+.oa-account button {
+  font: inherit;
+  background: none;
+  border: 0;
+  color: inherit;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.oa-account button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+.oa-account form {
+  max-width: 410px;
+  margin: auto;
+}
+.oa-account label,
+.oa-account small {
+  display: block;
+  text-align: left;
+  font-size: 15px;
+  margin-top: 18px;
+}
+.oa-account small {
+  font-size: 13px;
+  margin-top: 6px;
+}
+.oa-account input {
+  display: block;
+  font:
+    16px Jost,
+    sans-serif;
+  padding: 12px;
+  width: 100%;
+  border: 1px solid #ccc7be;
+  margin-top: 5px;
+  box-sizing: border-box;
+}
+.oa-account .oa-primary {
+  background: #161616;
+  color: #fff;
+  display: block;
+  margin: 28px auto 20px;
+  padding: 16px;
+  width: min(100%, 410px);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 13px;
+  text-decoration: none;
+}
+.oa-account .oa-primary:hover {
+  background: #765423;
+}
+.oa-account [role="alert"] {
+  color: #992a21;
+}
+.oa-account article {
+  text-align: left;
+  border-top: 1px solid #dfdbd6;
+  padding: 20px 0;
+}
+.oa-account article div,
+.oa-account article header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 6px 0;
+  flex-wrap: wrap;
+}
+.oa-account article time,
+.oa-account .oa-track {
+  font-size: 14px;
+  color: #635d57;
+}
+.oa-account article div:last-child {
+  margin-top: 18px;
+}

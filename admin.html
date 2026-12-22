@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>ORVELLA · Store admin</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: auto;
+      padding: 24px;
+      max-width: 1140px;
+      background: #faf8f4;
+      color: #382920;
+      font:
+        15px/1.55 system-ui,
+        sans-serif;
+    }
+    header,
+    nav,
+    article,
+    form {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    header {
+      border-bottom: 1px solid #dbd3cb;
+      padding-bottom: 20px;
+    }
+    a {
+      font: 26px Georgia;
+      letter-spacing: 0.18em;
+      color: inherit;
+      text-decoration: none;
+      margin-right: auto;
+    }
+    h1,
+    h2 {
+      font: normal 32px Georgia;
+      margin: 18px 0;
+    }
+    h2 {
+      font-size: 21px;
+      margin: 0 0 6px;
+    }
+    input,
+    select,
+    button {
+      font: inherit;
+      padding: 10px 14px;
+      color: inherit;
+      background: white;
+      border: 1px solid #c7bbae;
+      border-radius: 4px;
+      max-width: 100%;
+    }
+    button {
+      cursor: pointer;
+    }
+    button:hover,
+    button[aria-pressed="true"],
+    button[type="submit"] {
+      background: #493128;
+      color: white;
+    }
+    button:disabled {
+      opacity: 0.6;
+    }
+    #login,
+    article {
+      background: white;
+      padding: 24px;
+      border: 1px solid #e7e1db;
+      margin: 14px auto;
+    }
+    #login {
+      max-width: 420px;
+      margin: 10vh auto 24px;
+    }
+    #login > * {
+      width: 100%;
+    }
+    [hidden] {
+      display: none;
+    }
+    article div {
+      flex: 1 1 300px;
+      overflow-wrap: anywhere;
+      white-space: pre-line;
+    }
+    small {
+      color: #7c695e;
+    }
+    #notice {
+      position: sticky;
+      top: 10px;
+      background: #ede3d9;
+      text-align: center;
+      padding: 10px;
+    }
+    #notice:empty {
+      display: none;
+    }
+    input[type="number"] {
+      width: 146px;
+    }
+    nav {
+      margin: 24px 0;
+    }
+    #search {
+      margin-left: auto;
+    }
+  </style>
+  <header>
+    <a href="/">ORVELLA</a>Store admin<button hidden id="logout">
+      Sign out
+    </button>
+  </header>
+  <form id="login" hidden>
+    <h1>Sign in</h1>
+    <label for="password">Admin password</label>
+    <input
+      id="password"
+      required
+      autocomplete="current-password"
+      type="password"
+    />
+    <button type="submit">Sign in</button>
+  </form>
+  <p id="notice" role="status"></p>
+  <main hidden>
+    <nav>
+      <button id="orders">Orders</button
+      ><button id="inventory">Inventory</button
+      ><button id="refresh">Refresh</button>
+      <input
+        type="search"
+        id="search"
+        placeholder="Search"
+        aria-label="Search"
+      />
+    </nav>
+    <section></section>
+  </main>
+  <script>
+    const $ = (s) => document.querySelector(s);
+    let data,
+      tab = "orders";
+    function message(text) {
+      $("#notice").textContent = text;
+    }
+    function signedIn(ok) {
+      $("main").hidden = $("#logout").hidden = !ok;
+      $("#login").hidden = ok;
+      if (!ok) {
+        data = null;
+        $("section").replaceChildren();
+        $("#search").value = "";
+      }
+    }
+    async function request(path = "", body) {
+      const res = await fetch(
+        "/api/admin" + path,
+        body
+          ? {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(body),
+            }
+          : {},
+      );
+      const result = await res.json();
+      if (res.status === 401) signedIn(false);
+      if (!res.ok) throw Error(result.error);
+      return result;
+    }
+    async function run(action, button) {
+      if (button) button.disabled = true;
+      message("");
+      try {
+        await action();
+      } catch (error) {
+        message(error.message);
+      } finally {
+        if (button) button.disabled = false;
+      }
+    }
+    async function refresh() {
+      data = await request();
+      signedIn(true);
+      render();
+    }
+    $("#login").onsubmit = (e) => {
+      e.preventDefault();
+      const password = $("#password").value;
+      $("#password").value = "";
+      run(async () => {
+        await request("/login", { password });
+        await refresh();
+      }, e.submitter);
+    };
+    $("#logout").onclick = () =>
+      run(async () => {
+        await request("/logout", {});
+        signedIn(false);
+      });
+    $("#refresh").onclick = () => run(refresh);
+    for (const key of ["orders", "inventory"])
+      $("#" + key).onclick = () => {
+        tab = key;
+        $("#search").value = "";
+        message("");
+        render();
+      };
+    $("#search").oninput = render;
+    function add(parent, tag, text = "") {
+      const el = document.createElement(tag);
+      el.textContent = text;
+      parent.append(el);
+      return el;
+    }
+    const money = (n) =>
+      n == null ? "Price on request" : "₹" + n.toLocaleString("en-IN");
+    function render() {
+      const orders = tab === "orders";
+      $("#orders").setAttribute("aria-pressed", orders);
+      $("#inventory").setAttribute("aria-pressed", !orders);
+      const list = $("section");
+      list.replaceChildren();
+      const q = $("#search").value.trim().toLowerCase();
+      const rows = (orders ? data.orders : data.products).filter((r) =>
+        JSON.stringify(r).toLowerCase().includes(q),
+      );
+      add(
+        list,
+        "h1",
+        (orders ? "Orders" : "Inventory") + " (" + rows.length + ")",
+      );
+      if (!orders)
+        add(
+          list,
+          "p",
+          "Leave the INR price blank for price on request. Availability applies to all options.",
+        );
+      if (!rows.length)
+        add(
+          list,
+          "p",
+          q
+            ? "No matches."
+            : orders
+              ? "No order requests yet."
+              : "No products yet.",
+        );
+      for (const row of rows) {
+        const article = add(list, "article"),
+          info = add(article, "div"),
+          form = add(article, "form");
+        let save;
+        if (orders) {
+          add(info, "h2", row.number);
+          add(info, "small", new Date(row.createdAt).toLocaleString("en-IN"));
+          add(
+            info,
+            "p",
+            [
+              row.name,
+              row.email,
+              row.phone,
+              [row.address, row.city, row.state, row.pincode].join(", "),
+            ].join("\n"),
+          );
+          for (const item of row.items)
+            add(
+              info,
+              "div",
+              [item.name, item.option].filter(Boolean).join(" · ") +
+                " × " +
+                item.quantity +
+                " @ " +
+                money(item.price),
+            );
+          add(info, "strong", "Subtotal · " + money(row.total));
+          const select = add(form, "select");
+          select.setAttribute("aria-label", "Order status");
+          for (const status of data.statuses) add(select, "option", status);
+          select.value = row.status;
+          save = async () => {
+            const status = select.value;
+            await request("/status", { number: row.number, status });
+            row.status = status;
+          };
+        } else {
+          add(info, "h2", row.name);
+          add(info, "small", row.category + " · " + row.slug);
+          const price = add(add(form, "label", "₹ "), "input");
+          Object.assign(price, {
+            type: "number",
+            min: "0.01",
+            max: "1000000000",
+            step: "0.01",
+            placeholder: "On request",
+            value: row.price ?? "",
+          });
+          const checkbox = add(add(form, "label", "Available "), "input");
+          Object.assign(checkbox, { type: "checkbox", checked: row.available });
+          save = async () => {
+            const body = {
+              slug: row.slug,
+              price: price.value === "" ? null : price.valueAsNumber,
+              available: checkbox.checked,
+            };
+            await request("/product", body);
+            Object.assign(row, body);
+          };
+        }
+        const button = add(form, "button", "Save");
+        button.type = "submit";
+        form.onsubmit = (e) => {
+          e.preventDefault();
+          run(async () => {
+            await save();
+            message("Saved · " + (row.number || row.name));
+          }, button);
+        };
+      }
+    }
+    run(refresh);
+  </script>
+</html>
