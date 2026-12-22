@@ -38,6 +38,7 @@ const cats = [
   "German Silver",
   "Invisible Chain",
   "Peacock Collection",
+  "Women’s Earrings",
 ];
 const menu = [
   "Necklaces",
@@ -49,11 +50,14 @@ const menu = [
   "German Silver",
   "Invisible Chain",
   "Peacock Collection",
+  "Women’s Earrings",
+  "Bangles",
+  "Anklets",
 ];
 const route = (s) =>
   s === "All Collections"
     ? "/shop"
-    : "/shop/" + s.toLowerCase().replaceAll(" ", "-");
+    : "/shop/" + s.toLowerCase().replaceAll("’", "").replaceAll(" ", "-");
 const money = (n) =>
   n == null
     ? "Price on request"
@@ -61,12 +65,27 @@ const money = (n) =>
         style: "currency",
         currency: "INR",
       }).format(n);
-const images = (p) =>
-  extras[p.slug] ||
-  Array.from(
-    { length: counts[p.slug] || 3 },
-    (_, i) => "/products/" + p.slug + "-" + i + ".webp",
+const images = (p, option = p.options[0]) => {
+  if (p.photoSets) {
+    const idx = Math.max(0, p.options.indexOf(option));
+    return p.photoSets[idx].map(
+      (ext, k) => "/gallery/" + p.slug + "-" + idx + "-" + k + "." + ext,
+    );
+  }
+  return (
+    extras[p.slug] ||
+    Array.from(
+      { length: counts[p.slug] || 3 },
+      (_, i) => "/products/" + p.slug + "-" + i + ".webp",
+    )
   );
+};
+const preview = (p, i = 0) => {
+  const imgs = images(p);
+  if (p.photoSets)
+    return imgs[p.cover ? 1 - i : i].replace(/\.(jpg|png)$/, ".webp");
+  return imgs[i && p.stylingView ? p.stylingView : i] || imgs[0];
+};
 function saved(key) {
   const [v, set] = useState(() => {
     try {
@@ -241,11 +260,20 @@ function Shop({ products, path, Card }) {
     [max, M] = useState(""),
     [query, Q] = useState("");
   const tag = cats.concat("New Arrivals").find((c) => route(c) === path);
-  let a = (tag === "New Arrivals" ? products.slice(0, 24) : products).filter(
+  let a = (
+    tag === "New Arrivals"
+      ? products.filter((p) => p.photoSets).slice(0, 24)
+      : products
+  ).filter(
     (p) =>
-      (!tag || tag === "New Arrivals" || p.category === tag) &&
+      (!tag ||
+        tag === "New Arrivals" ||
+        p.category === tag ||
+        (tag === "Earrings" && p.photoSets)) &&
       (!max || p.price <= +max) &&
-      p.name.toLowerCase().includes(query.trim().toLowerCase()),
+      (p.name + " " + p.description + " " + p.options.join(" "))
+        .toLowerCase()
+        .includes(query.trim().toLowerCase()),
   );
   if (sort !== "Featured")
     a.sort((x, y) =>
@@ -268,6 +296,24 @@ function Shop({ products, path, Card }) {
           </Link>
         ))}
       </nav>
+      {tag === "Women’s Earrings" && (
+        <div className="facets" aria-label="Popular styles">
+          {["Jhumka", "Stud", "Hoop", "Pearl", "Dangler", "Chandbali"].map(
+            (t) => (
+              <button
+                key={t}
+                aria-pressed={query === t}
+                onClick={() => {
+                  Q(t === query ? "" : t);
+                  L(24);
+                }}
+              >
+                {t}
+              </button>
+            ),
+          )}
+        </div>
+      )}
       <div className="sort">
         <input
           aria-label="Search products"
@@ -282,7 +328,7 @@ function Shop({ products, path, Card }) {
           onChange={(e) => M(e.target.value)}
         >
           <option value="">All prices</option>
-          {[2500, 3500, 5000].map((n) => (
+          {[500, 1000, 1500, 2500, 3500, 5000].map((n) => (
             <option key={n} value={n}>
               Up to ₹{n}
             </option>
@@ -526,8 +572,7 @@ function App() {
     D("cart");
   }
   function Card({ product: p }) {
-    let liked = wishlist.includes(p.slug),
-      pics = images(p);
+    let liked = wishlist.includes(p.slug);
     return (
       <article className="item">
         <button
@@ -539,37 +584,46 @@ function App() {
         </button>
         <a href={"/product/" + p.slug}>
           <div>
-            <img loading="lazy" src={pics[0]} alt={p.name} />
-            <img loading="lazy" src={pics[1] || pics[0]} alt="" />
+            <img loading="lazy" src={preview(p)} alt={p.name} />
+            <img loading="lazy" src={preview(p, 1)} alt="" />
           </div>
           <section>
             <small>{p.category}</small>
             <strong>{p.name}</strong>
-            <span>{p.available ? money(p.price) : "Unavailable"}</span>
-            {p.options.length > 1 && !p.options[0].startsWith("Size") && (
-              <div className="dots">
-                {[...new Set(p.options.map((v) => v.split(" / ")[0]))]
-                  .slice(0, 6)
-                  .map((s) => (
-                    <i
-                      key={s}
-                      title={s}
-                      style={{
-                        background:
-                          {
-                            gold: "#d6af66",
-                            silver: "#ddd",
-                            clear: "#fff",
-                            green: "#718672",
-                            pink: "#f5b7c5",
-                            white: "#fff",
-                            rose: "#e3b9a2",
-                          }[s.toLowerCase()] || s,
-                      }}
-                    />
-                  ))}
-              </div>
-            )}
+            <span>
+              {p.available
+                ? (p.optionPrices &&
+                  new Set(Object.values(p.optionPrices)).size > 1
+                    ? "From "
+                    : "") + money(p.price)
+                : "Unavailable"}
+            </span>
+            {p.options.length > 1 &&
+              !p.options[0].startsWith("Size") &&
+              !p.photoSets && (
+                <div className="dots">
+                  {[...new Set(p.options.map((v) => v.split(" / ")[0]))]
+                    .slice(0, 6)
+                    .map((s) => (
+                      <i
+                        key={s}
+                        title={s}
+                        style={{
+                          background:
+                            {
+                              gold: "#d6af66",
+                              silver: "#ddd",
+                              clear: "#fff",
+                              green: "#718672",
+                              pink: "#f5b7c5",
+                              white: "#fff",
+                              rose: "#e3b9a2",
+                            }[s.toLowerCase()] || s,
+                        }}
+                      />
+                    ))}
+                </div>
+              )}
           </section>
         </a>
       </article>
@@ -727,13 +781,14 @@ function App() {
                       .toLowerCase()
                       .includes(q.trim().toLowerCase()),
                   )
+                  .slice(0, 50)
                   .map((p) => (
                     <a
                       className="result"
                       key={p.slug}
                       href={"/product/" + p.slug}
                     >
-                      <img src={images(p)[0]} loading="lazy" alt="" />
+                      <img src={preview(p)} loading="lazy" alt="" />
                       {p.name}
                       <span>{money(p.price)}</span>
                     </a>

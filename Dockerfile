@@ -7,7 +7,7 @@ RUN npm run build
 FROM node:24-bookworm-slim
 WORKDIR /app
 COPY --from=build /app/dist ./dist
-COPY server.mjs price.mjs catalog.json admin.html ./
+COPY server.mjs price.mjs earrings.json catalog.json admin.html ./
 RUN mkdir /data && chown node:node /data
 USER node
 ENV NODE_ENV=production

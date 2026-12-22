@@ -4,7 +4,7 @@ services:
     restart: unless-stopped
     env_file: .env
     ports: ["127.0.0.1:3022:3000"]
-    volumes: ["orvella-data:/data"]
+    volumes: ["orvella-data:/data", "./gallery:/app/gallery:ro"]
     healthcheck:
       test: ["CMD","node","-e","fetch('http://127.0.0.1:3000/api/health').then(r=>{if(!r.ok)process.exit(1)})"]
       interval: 15s

@@ -9,6 +9,17 @@ import { fileURLToPath } from "node:url";
 
 const root = fileURLToPath(new URL(".", import.meta.url));
 const dist = resolve(root, "dist");
+const galleryOrigins = new Map();
+const archive = JSON.parse(readFileSync(join(root, "earrings.json"), "utf8"));
+for (const [slug, groups] of Object.entries(archive)) {
+  Object.values(groups).forEach((set, j) =>
+    set.forEach((url, k) => {
+      if (!url.startsWith("https://cdn.shopify.com/s/files/1/0610/9472/3750/"))
+        throw Error("Unexpected gallery source");
+      galleryOrigins.set("/gallery/" + slug + "-" + j + "-" + k, url);
+    }),
+  );
+}
 const products = JSON.parse(readFileSync(join(root, "catalog.json"), "utf8"));
 const dir = process.env.DATA_DIR || "/data";
 mkdirSync(dir, { recursive: true, mode: 0o700 });
@@ -421,6 +432,32 @@ createServer(async (req, res) => {
     if (path.startsWith("/api/"))
       return res.end(JSON.stringify(await api(req, res, path)));
     if (!["GET", "HEAD"].includes(req.method)) fail(405, "Method unavailable.");
+    if (path.startsWith("/gallery/")) {
+      const base = path.replace(/\.(jpg|webp|png)$/, "");
+      const origin = galleryOrigins.get(base);
+      if (!origin) fail(404, "Image not found");
+      const ext = extname(new URL(origin).pathname);
+      const full = base + ext;
+      if (path !== full && path !== base + ".webp") fail(404, "Unknown format");
+      const mediaDir = join(root, "gallery");
+      const thumb = join(mediaDir, path.slice(9));
+      const local = statSync(thumb, { throwIfNoEntry: false })?.isFile()
+        ? thumb
+        : join(mediaDir, full.slice(9));
+      const stat = statSync(local, { throwIfNoEntry: false });
+      if (!stat) {
+        res.writeHead(302, { Location: origin });
+        return res.end();
+      }
+      res.writeHead(200, {
+        "Content-Type": types[extname(local)],
+        "Content-Length": stat.size,
+        "Cache-Control": "public, max-age=86400",
+      });
+      return createReadStream(local)
+        .on("error", () => res.destroy())
+        .pipe(res);
+    }
     let file = resolve(dist, "." + decodeURIComponent(path));
     if (file !== dist && !file.startsWith(dist + "/")) fail(404, "Not found.");
     if (path === "/admin" || path === "/admin/") {

@@ -83,6 +83,18 @@ function Gallery({ photos, name }) {
   const move = (step) =>
     setIndex((old) => (old + step + photos.length) % photos.length);
   const touch = useRef(null);
+  const thumbs = useRef(null);
+  useEffect(() => {
+    const track = thumbs.current,
+      thumb = track?.children[index];
+    if (!thumb) return;
+    if (track.scrollWidth > track.clientWidth)
+      track.scrollLeft =
+        thumb.offsetLeft - (track.clientWidth - thumb.clientWidth) / 2;
+    if (track.scrollHeight > track.clientHeight)
+      track.scrollTop =
+        thumb.offsetTop - (track.clientHeight - thumb.clientHeight) / 2;
+  }, [index]);
   const alt = name + ", view " + (index + 1);
   const arrows = photos.length > 1 && (
     <>
@@ -128,7 +140,7 @@ function Gallery({ photos, name }) {
         </button>
         {arrows}
       </div>
-      <div className="ov-thumbs">
+      <div ref={thumbs} className="ov-thumbs">
         {photos.map((src, i) => (
           <button
             key={i}
@@ -230,15 +242,30 @@ function Piece({
         <ArrowLeft size={16} /> Shop all
       </button>
       <div className="ov-piece">
-        <Gallery photos={images(p)} name={p.name} />
+        <Gallery key={option} photos={images(p, option)} name={p.name} />
         <div className="ov-info">
           <div className="ov-category">{p.category}</div>
           <h1>{p.name}</h1>
           <div className="ov-price">
             {p.price == null ? "Price on request" : money(priceFor(p, option))}
           </div>
-          <p>{p.description}</p>
-          {!p.slug.match(/^(gs|pc|ic)-/) && (
+          {p.description && !p.description.includes(" — ") && (
+            <p>{p.description}</p>
+          )}
+          {p.photoSets && p.description.includes(" — ") && (
+            <dl className="jewel-specs">
+              {p.description.split(" · ").map((row) => {
+                const [label, value] = row.split(" — ");
+                return (
+                  <div key={label}>
+                    <dt>{label}</dt>
+                    <dd>{value}</dd>
+                  </div>
+                );
+              })}
+            </dl>
+          )}
+          {p.stylingView && (
             <p className="photo-note">
               Some styling views are digitally generated. Refer to the first
               photo for design details.
@@ -555,7 +582,7 @@ export function CartDrawer({
                     onClick={() => go("/product/" + slug)}
                     disabled={busy}
                   >
-                    <img src={images(p)[0]} alt={p.name} />
+                    <img src={images(p, option)[0]} alt={p.name} />
                   </button>
                 )}
                 <div>
