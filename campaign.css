@@ -1,0 +1,169 @@
+.notice {
+  background: #410d20;
+}
+.campaign {
+  display: grid;
+  grid-template-columns: 45% 55%;
+  color: #fff6e8;
+  transition: background-color 0.65s;
+}
+.story {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 3vw 0;
+  background: radial-gradient(ellipse at 75% 45%, #ffaf8a18, transparent 70%);
+}
+.story small {
+  color: #f1cd95;
+  letter-spacing: 0.27em;
+}
+.story h1,
+.fresh h2 {
+  text-transform: none;
+  letter-spacing: -0.035em;
+}
+.story h1 {
+  text-align: center;
+  font-size: clamp(68px, 7.6vw, 160px);
+  line-height: 0.89;
+  margin: 1vw 0 2.6vw;
+}
+.story i {
+  display: block;
+  color: #f9daa6;
+}
+.story > a,
+.fresh a[href="/shop/new-arrivals"] {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.17em;
+  font-weight: 500;
+}
+.story > a {
+  background: #fff5df;
+  color: #421023;
+  padding: 16px 28px;
+  transition: background 0.3s;
+}
+.story > a:hover {
+  background: #efc585;
+}
+.turn {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 2vw;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+}
+.turn button {
+  width: 42px;
+  height: 42px;
+  color: inherit;
+  font-size: 22px;
+  transition: transform 0.3s;
+}
+.turn button:hover {
+  transform: scale(1.25);
+}
+.portrait {
+  position: relative;
+  overflow: hidden;
+  min-height: 40vw;
+  background: #37141c;
+}
+.portrait img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 53%;
+  transition: scale 1s;
+}
+.portrait:hover img {
+  scale: 1.035;
+}
+.portrait span {
+  position: absolute;
+  bottom: 5%;
+  right: 4%;
+  padding: 12px 19px;
+  background: #220f12d9;
+  color: white;
+  font-size: 14px;
+}
+.fresh {
+  padding-top: clamp(32px, 3.3vw, 68px);
+}
+.fresh > div:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #58132a;
+}
+.fresh h2 {
+  font-size: clamp(36px, 3.7vw, 74px);
+}
+.fresh > div:first-child a {
+  border-bottom: 1px solid;
+  padding: 6px 0;
+}
+.fresh .grid {
+  margin-top: 22px;
+}
+.category a:hover {
+  background: #58132a;
+  color: white;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .story h1,
+  .portrait img {
+    animation: portraitIn 0.65s ease-out;
+  }
+  @keyframes portraitIn {
+    from {
+      opacity: 0.2;
+      transform: translateY(6px);
+    }
+  }
+}
+@media (max-width: 760px) {
+  .campaign {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .portrait {
+    height: min(90vw, 480px);
+  }
+  .portrait span {
+    font-size: 12px;
+    padding: 9px 12px;
+  }
+  .story {
+    padding: 23px 0 10px;
+  }
+  .story small {
+    font-size: 9px;
+    margin: 0;
+  }
+  .story h1 {
+    font-size: 12vw;
+    margin: 10px 0 20px;
+  }
+  .story i {
+    display: inline;
+  }
+  .story > a {
+    padding: 12px 20px;
+    font-size: 10px;
+  }
+  .turn {
+    margin-top: 3px;
+  }
+  .fresh .grid {
+    margin-top: 14px;
+  }
+}

@@ -25,7 +25,7 @@ import "@fontsource/cormorant-garamond/latin-400-italic.css";
 import "./style.css";
 import { ProductPage, CartDrawer, TrackPage, WishlistPage } from "./Shopping";
 import Account from "./Account";
-import featured from "./featured.json";
+import "./campaign.css";
 import counts from "./views.json";
 const cats = [
   "Necklaces",
@@ -108,6 +108,72 @@ function Link({ to, children, ...props }) {
     </a>
   );
 }
+const newArrivals = (products) =>
+  products.filter((p) => p.photoSets && p.available).slice(0, 24);
+const portraits = [
+  ["vy-7773230432422", "Pearls in", "bloom", "Nazakat pearl hoops", "#58132a"],
+  ["vy-15856115974310", "A touch of", "green", "Meher Taj danglers", "#103d34"],
+  ["vy-7465738207398", "Shades of", "blue", "Bagh E Fiza jhumkas", "#142a49"],
+];
+function Campaign({ products }) {
+  const [index, setIndex] = useState(0);
+  const slides = portraits
+    .map(([slug, ...copy]) => [
+      products.find((p) => p.slug === slug && p.available),
+      ...copy,
+    ])
+    .filter(([p]) => p);
+  if (!slides.length) return null;
+  const current = index % slides.length;
+  const [p, title, accent, label, color] = slides[current];
+  return (
+    <section
+      className="campaign"
+      aria-label="Featured earrings"
+      style={{ backgroundColor: color }}
+    >
+      <div className="story">
+        <small>The earring collection</small>
+        <h1 key={p.slug}>
+          {title} <i>{accent}</i>
+        </h1>
+        <Link to={route("New Arrivals")}>Shop new arrivals　↗</Link>
+        {slides.length > 1 && (
+          <div className="turn">
+            <button
+              aria-label="Previous portrait"
+              onClick={() =>
+                setIndex((current + slides.length - 1) % slides.length)
+              }
+            >
+              ←
+            </button>
+            <span>
+              0{current + 1}　/　0{slides.length}
+            </span>
+            <button
+              aria-label="Next portrait"
+              onClick={() => setIndex((current + 1) % slides.length)}
+            >
+              →
+            </button>
+          </div>
+        )}
+      </div>
+      <Link className="portrait" to={"/product/" + p.slug} aria-live="polite">
+        <img
+          key={p.slug}
+          src={images(p)[1]}
+          alt={p.name}
+          fetchPriority="high"
+        />
+        <span>
+          {label}　·　{money(p.price).replace(".00", "")}　↗
+        </span>
+      </Link>
+    </section>
+  );
+}
 function Home({ products, Card }) {
   const rail = useRef();
   const look = [
@@ -120,25 +186,21 @@ function Home({ products, Card }) {
   ];
   return (
     <>
-      <section className="hero">
-        <img
-          src="/images/hero.webp"
-          alt="Model wearing stacked gold necklaces, gold hoops and a star pendant"
-          fetchPriority="high"
-        />
-        <div>
-          <small>The new collection</small>
-          <h1>
-            Timeless beauty.
-            <br />
-            <i>Always.</i>
-          </h1>
-          <Link className="outline" to="/shop">
-            Discover collection
-          </Link>
-        </div>
-      </section>
+      <Campaign products={products} />
       <main className="shell">
+        <section className="fresh">
+          <div>
+            <h2>New arrivals</h2>
+            <Link to={route("New Arrivals")}>View all　↗</Link>
+          </div>
+          <div className="grid">
+            {newArrivals(products)
+              .slice(0, 12)
+              .map((p) => (
+                <Card key={p.slug} product={p} />
+              ))}
+          </div>
+        </section>
         <section className="category reveal">
           <small>Curated offerings</small>
           <h2>Shop by category</h2>
@@ -149,21 +211,6 @@ function Home({ products, Card }) {
               </Link>
             ))}
           </div>
-        </section>
-        <section className="centre reveal">
-          <small>Current favourites ✦</small>
-          <h2>The ORVELLA edit</h2>
-          <div className="grid">
-            {featured
-              .map((slug) => products.find((p) => p.slug === slug))
-              .filter(Boolean)
-              .map((p) => (
-                <Card key={p.slug} product={p} />
-              ))}
-          </div>
-          <Link to="/shop" className="outline more">
-            See more
-          </Link>
         </section>
         <section className="standard reveal">
           <small>The ORVELLA standard</small>
@@ -239,7 +286,7 @@ function Home({ products, Card }) {
                   i < 4
                     ? "/images/look" + i + ".webp"
                     : i === 4
-                      ? "/images/hero.webp"
+                      ? "/products/north-star-bracelet-3.webp"
                       : "/products/night-sky-anklet-0.webp"
                 }
                 alt=""
@@ -260,11 +307,7 @@ function Shop({ products, path, Card }) {
     [max, M] = useState(""),
     [query, Q] = useState("");
   const tag = cats.concat("New Arrivals").find((c) => route(c) === path);
-  let a = (
-    tag === "New Arrivals"
-      ? products.filter((p) => p.photoSets).slice(0, 24)
-      : products
-  ).filter(
+  let a = (tag === "New Arrivals" ? newArrivals(products) : products).filter(
     (p) =>
       (!tag ||
         tag === "New Arrivals" ||
