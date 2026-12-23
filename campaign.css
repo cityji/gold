@@ -1,4 +1,4 @@
-.notice {
+html:not(.classic) .notice {
   background: #410d20;
 }
 .campaign {
@@ -114,7 +114,7 @@
 .fresh .grid {
   margin-top: 22px;
 }
-.category a:hover {
+html:not(.classic) .category a:hover {
   background: #58132a;
   color: white;
 }

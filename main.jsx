@@ -26,6 +26,10 @@ import "./style.css";
 import { ProductPage, CartDrawer, TrackPage, WishlistPage } from "./Shopping";
 import Account from "./Account";
 import "./campaign.css";
+import featured from "./featured.json";
+const classic =
+  new URLSearchParams(location.search).get("layout") === "earlier";
+if (classic) document.documentElement.classList.add("classic");
 import counts from "./views.json";
 const cats = [
   "Necklaces",
@@ -184,11 +188,8 @@ function Home({ products, Card }) {
     "Bracelets",
     "Anklets",
   ];
-  const params = new URLSearchParams(location.search);
-  const earlier =
-    params.get("layout") === "earlier" || params.get("v") === "2e6c818";
   const looks = (
-    <section className={earlier ? "shell looks reveal" : "looks reveal"}>
+    <section className={classic ? "shell looks reveal" : "looks reveal"}>
       <div>
         <small>How to wear it</small>
         <button
@@ -223,7 +224,9 @@ function Home({ products, Card }) {
                 i < 4
                   ? "/images/look" + i + ".webp"
                   : i === 4
-                    ? "/products/north-star-bracelet-3.webp"
+                    ? classic
+                      ? "/images/hero.webp"
+                      : "/products/north-star-bracelet-3.webp"
                     : "/products/night-sky-anklet-0.webp"
               }
               alt=""
@@ -237,7 +240,7 @@ function Home({ products, Card }) {
     </section>
   );
   const category = (
-    <section className={!earlier ? "shell category reveal" : "category reveal"}>
+    <section className={classic ? "category reveal" : "shell category reveal"}>
       <small>Curated offerings</small>
       <h2>Shop by category</h2>
       <div>
@@ -251,22 +254,66 @@ function Home({ products, Card }) {
   );
   return (
     <>
-      <Campaign products={products} />
-      <main className="shell">
-        <section className="fresh">
+      {classic ? (
+        <section className="hero">
+          <img
+            src="/images/hero.webp"
+            alt="Model wearing stacked gold necklaces, gold hoops and a star pendant"
+            fetchPriority="high"
+          />
           <div>
-            <h2>New arrivals</h2>
-            <Link to={route("New Arrivals")}>View all　↗</Link>
-          </div>
-          <div className="grid">
-            {newArrivals(products)
-              .slice(0, 12)
-              .map((p) => (
-                <Card key={p.slug} product={p} />
-              ))}
+            <small>The new collection</small>
+            <h1>
+              Timeless beauty.
+              <br />
+              <i>Always.</i>
+            </h1>
+            <Link className="outline" to="/shop">
+              Discover collection
+            </Link>
           </div>
         </section>
-        {earlier ? category : looks}
+      ) : (
+        <Campaign products={products} />
+      )}
+      <main className="shell">
+        {classic ? (
+          <>
+            {category}
+            <section className="centre reveal">
+              <small>Current favourites ✦</small>
+              <h2>The ORVELLA edit</h2>
+              <div className="grid">
+                {featured
+                  .map((slug) => products.find((p) => p.slug === slug))
+                  .filter(Boolean)
+                  .map((p) => (
+                    <Card key={p.slug} product={p} />
+                  ))}
+              </div>
+              <Link to="/shop" className="outline more">
+                See more
+              </Link>
+            </section>
+          </>
+        ) : (
+          <>
+            <section className="fresh">
+              <div>
+                <h2>New arrivals</h2>
+                <Link to={route("New Arrivals")}>View all　↗</Link>
+              </div>
+              <div className="grid">
+                {newArrivals(products)
+                  .slice(0, 12)
+                  .map((p) => (
+                    <Card key={p.slug} product={p} />
+                  ))}
+              </div>
+            </section>
+            {looks}
+          </>
+        )}
         <section className="standard reveal">
           <small>The ORVELLA standard</small>
           <h2>Jewellery for every day</h2>
@@ -306,7 +353,7 @@ function Home({ products, Card }) {
           </Link>
         </div>
       </section>
-      {earlier ? looks : category}
+      {classic ? looks : category}
     </>
   );
 }
