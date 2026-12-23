@@ -184,6 +184,71 @@ function Home({ products, Card }) {
     "Bracelets",
     "Anklets",
   ];
+  const params = new URLSearchParams(location.search);
+  const earlier =
+    params.get("layout") === "earlier" || params.get("v") === "2e6c818";
+  const looks = (
+    <section className={earlier ? "shell looks reveal" : "looks reveal"}>
+      <div>
+        <small>How to wear it</small>
+        <button
+          aria-label="Previous look"
+          onClick={() =>
+            rail.current.scrollBy({
+              left: -rail.current.clientWidth / 2,
+              behavior: "smooth",
+            })
+          }
+        >
+          <ArrowLeft />
+        </button>
+        <button
+          aria-label="Next look"
+          onClick={() =>
+            rail.current.scrollBy({
+              left: rail.current.clientWidth / 2,
+              behavior: "smooth",
+            })
+          }
+        >
+          <ArrowRight />
+        </button>
+      </div>
+      <div ref={rail}>
+        {look.map((s, i) => (
+          <Link key={s} to={route(s)}>
+            <img
+              loading="lazy"
+              src={
+                i < 4
+                  ? "/images/look" + i + ".webp"
+                  : i === 4
+                    ? "/products/north-star-bracelet-3.webp"
+                    : "/products/night-sky-anklet-0.webp"
+              }
+              alt=""
+            />
+            <span>
+              {s} <ArrowUpRight size={16} />
+            </span>
+          </Link>
+        ))}
+      </div>
+    </section>
+  );
+  const category = (
+    <section className={!earlier ? "shell category reveal" : "category reveal"}>
+      <small>Curated offerings</small>
+      <h2>Shop by category</h2>
+      <div>
+        {menu.map((s) => (
+          <Link key={s} to={route(s)}>
+            {s}
+          </Link>
+        ))}
+      </div>
+    </section>
+  );
   return (
     <>
       <Campaign products={products} />
@@ -201,53 +266,7 @@ function Home({ products, Card }) {
               ))}
           </div>
         </section>
-        <section className="looks reveal">
-          <div>
-            <small>How to wear it</small>
-            <button
-              aria-label="Previous look"
-              onClick={() =>
-                rail.current.scrollBy({
-                  left: -rail.current.clientWidth / 2,
-                  behavior: "smooth",
-                })
-              }
-            >
-              <ArrowLeft />
-            </button>
-            <button
-              aria-label="Next look"
-              onClick={() =>
-                rail.current.scrollBy({
-                  left: rail.current.clientWidth / 2,
-                  behavior: "smooth",
-                })
-              }
-            >
-              <ArrowRight />
-            </button>
-          </div>
-          <div ref={rail}>
-            {look.map((s, i) => (
-              <Link key={s} to={route(s)}>
-                <img
-                  loading="lazy"
-                  src={
-                    i < 4
-                      ? "/images/look" + i + ".webp"
-                      : i === 4
-                        ? "/products/north-star-bracelet-3.webp"
-                        : "/products/night-sky-anklet-0.webp"
-                  }
-                  alt=""
-                />
-                <span>
-                  {s} <ArrowUpRight size={16} />
-                </span>
-              </Link>
-            ))}
-          </div>
-        </section>
+        {earlier ? category : looks}
         <section className="standard reveal">
           <small>The ORVELLA standard</small>
           <h2>Jewellery for every day</h2>
@@ -287,17 +306,7 @@ function Home({ products, Card }) {
           </Link>
         </div>
       </section>
-      <section className="shell category reveal">
-        <small>Curated offerings</small>
-        <h2>Shop by category</h2>
-        <div>
-          {menu.map((s) => (
-            <Link key={s} to={route(s)}>
-              {s}
-            </Link>
-          ))}
-        </div>
-      </section>
+      {earlier ? looks : category}
     </>
   );
 }
