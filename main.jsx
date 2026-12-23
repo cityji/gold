@@ -201,13 +201,49 @@ function Home({ products, Card }) {
               ))}
           </div>
         </section>
-        <section className="category reveal">
-          <small>Curated offerings</small>
-          <h2>Shop by category</h2>
+        <section className="looks reveal">
           <div>
-            {menu.map((s) => (
+            <small>How to wear it</small>
+            <button
+              aria-label="Previous look"
+              onClick={() =>
+                rail.current.scrollBy({
+                  left: -rail.current.clientWidth / 2,
+                  behavior: "smooth",
+                })
+              }
+            >
+              <ArrowLeft />
+            </button>
+            <button
+              aria-label="Next look"
+              onClick={() =>
+                rail.current.scrollBy({
+                  left: rail.current.clientWidth / 2,
+                  behavior: "smooth",
+                })
+              }
+            >
+              <ArrowRight />
+            </button>
+          </div>
+          <div ref={rail}>
+            {look.map((s, i) => (
               <Link key={s} to={route(s)}>
-                {s}
+                <img
+                  loading="lazy"
+                  src={
+                    i < 4
+                      ? "/images/look" + i + ".webp"
+                      : i === 4
+                        ? "/products/north-star-bracelet-3.webp"
+                        : "/products/night-sky-anklet-0.webp"
+                  }
+                  alt=""
+                />
+                <span>
+                  {s} <ArrowUpRight size={16} />
+                </span>
               </Link>
             ))}
           </div>
@@ -251,49 +287,13 @@ function Home({ products, Card }) {
           </Link>
         </div>
       </section>
-      <section className="shell looks reveal">
+      <section className="shell category reveal">
+        <small>Curated offerings</small>
+        <h2>Shop by category</h2>
         <div>
-          <small>How to wear it</small>
-          <button
-            aria-label="Previous look"
-            onClick={() =>
-              rail.current.scrollBy({
-                left: -rail.current.clientWidth / 2,
-                behavior: "smooth",
-              })
-            }
-          >
-            <ArrowLeft />
-          </button>
-          <button
-            aria-label="Next look"
-            onClick={() =>
-              rail.current.scrollBy({
-                left: rail.current.clientWidth / 2,
-                behavior: "smooth",
-              })
-            }
-          >
-            <ArrowRight />
-          </button>
-        </div>
-        <div ref={rail}>
-          {look.map((s, i) => (
+          {menu.map((s) => (
             <Link key={s} to={route(s)}>
-              <img
-                loading="lazy"
-                src={
-                  i < 4
-                    ? "/images/look" + i + ".webp"
-                    : i === 4
-                      ? "/products/north-star-bracelet-3.webp"
-                      : "/products/night-sky-anklet-0.webp"
-                }
-                alt=""
-              />
-              <span>
-                {s} <ArrowUpRight size={16} />
-              </span>
+              {s}
             </Link>
           ))}
         </div>
